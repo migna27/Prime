@@ -12,7 +12,14 @@ public class Palindrome {
     
 public static boolean isPalindrome(String value){
     
+     String text = value.replaceAll("\\s+", ""); // Elimina todos los espacios
+    String palindrome = text.toUpperCase();
+    String reversed = new StringBuilder(palindrome).reverse().toString();
+     if(palindrome == reversed){
+     return true;
+     } else{
+     return false;
+     }
     
-    return true;
 }
 }
